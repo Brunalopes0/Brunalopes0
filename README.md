@@ -89,7 +89,7 @@ Projeto Full Stack em desenvolvimento, criado para praticar a construção de ap
 ---
 ##  Acesse meu portfólio
 
-[Visualizar portfólio online](https://brunalopes0.github.io/Portif-lio/)
+[Visualizar portfólio online](https://brunalopes0.github.io/Portifolio/)
 
 <br>
 

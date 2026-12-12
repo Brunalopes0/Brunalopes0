@@ -62,13 +62,13 @@
 
 ## 🚀 Projetos
 
-### 🍕 Pizza Play
+### 🍕 Pizza Planet
 
 Landing page moderna e responsiva desenvolvida para uma pizzaria fictícia.
 
 **Tecnologias:** HTML e CSS.
 
-🔗 [Ver projeto](https://brunalopes0.github.io/Pizzaria/)
+🔗 [Ver projeto](https://brunalopes0.github.io/Pizza-planet/)
 
 ### 🍰 Doce Encanto — Aplicação web para uma doceria
 
